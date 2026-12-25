@@ -1706,6 +1706,15 @@ export const MCP_SERVERS: McpServer[] = [
     oauth: { mode: McpConnectionAuthModeEnum.ProviderManaged },
   },
   {
+    id: 'mint',
+    name: 'Mint',
+    description: 'Create and edit 3D models, images, video, and audio. Generation uses paid Mint Credits.',
+    url: 'https://mcp.mint.gg/mcp',
+    category: 'design',
+    popular: false,
+    oauth: { mode: McpConnectionAuthModeEnum.Dcr },
+  },
+  {
     id: 'mintlify',
     name: 'Mintlify',
     description: 'Search and manage Mintlify developer documentation.',
